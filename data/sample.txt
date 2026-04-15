@@ -1,0 +1,11 @@
+Q: What is attendance policy?
+A: Students must maintain 75% attendance.
+
+Q: Is ID card mandatory?
+A: Yes, ID card is required for exams.
+
+Q: Where is library?
+A: Library is near Block B.
+
+Q: What are exam rules?
+A: Students must carry hall ticket and ID card.
